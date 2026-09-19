@@ -28,6 +28,6 @@ def register_and_login(base_driver):
     login_page.login(register_data)
     main_page.wait_page_loaded()
 
-    yield()
+    return()
 
 
