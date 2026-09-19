@@ -1,0 +1,15 @@
+from selenium.webdriver.common.by import By
+
+main_page_title_locator = [By.XPATH, "//h1[text() = 'Соберите бургер']"]
+ingredient_modal_title_locator = [By.XPATH, "//h2[text() = 'Детали ингредиента']"]
+ingredient_modal_opened_locator = [By.XPATH, "//section[contains(@class, 'Modal_modal_opened__3ISw4')]//h2[text() = 'Детали ингредиента']"]
+ingredient_modal_closed_locator = [By.XPATH, "//section[contains(@class, 'Modal_modal__P3_V5') and not(contains(@class, 'Modal_modal_opened__3ISw4'))]//h2[text() = 'Детали ингредиента']"]
+ingredients_locator = [By.XPATH, "//a[contains(@class, 'BurgerIngredient_ingredient__1TVf6')]"]
+ingredients_counter_locator = [By.XPATH, "//p[@class = 'counter_counter__num__3nue1']"]
+ingredient_modal_close_btn_locator = [By.XPATH, "//button[contains(@class,'Modal_modal__close_modified__3V5XS')]"]
+cart_locator = [By.XPATH, "//section[contains(@class, 'BurgerConstructor_basket__29Cd7')]"]
+make_order_btn_locator =   [By.XPATH, "//button[text() = 'Оформить заказ']"]
+order_modal_locator = [By.XPATH, "//section[contains(@class, 'Modal_modal__P3_V5')]//p[text() = 'идентификатор заказа']"]
+order_modal_close_btn_locator = [By.XPATH, "//button[contains(@class, 'Modal_modal__close__TnseK')]"]
+order_modal_spinner_locator = [By.XPATH, "//img[contains(@class, 'Modal_modal__loading__3534A')]"]
+order_number_locator = [By.XPATH, "//h2[contains(@class, 'Modal_modal__title_shadow__3ikwq')]"]
